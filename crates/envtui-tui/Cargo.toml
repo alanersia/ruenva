@@ -1,0 +1,17 @@
+[package]
+name = "envtui-tui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+envtui-audit.workspace = true
+envtui-config.workspace = true
+envtui-core.workspace = true
+envtui-generator.workspace = true
+ratatui.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
